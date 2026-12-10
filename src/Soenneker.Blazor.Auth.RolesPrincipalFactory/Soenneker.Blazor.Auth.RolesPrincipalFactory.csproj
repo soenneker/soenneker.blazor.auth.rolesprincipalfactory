@@ -46,6 +46,6 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Authentication" Version="11.0.1" />
-        <PackageReference Include="Soenneker.Extensions.IIdentity" Version="11.0.576" />
+        <PackageReference Include="Soenneker.Extensions.IIdentity" Version="11.0.577" />
     </ItemGroup>
 </Project>
